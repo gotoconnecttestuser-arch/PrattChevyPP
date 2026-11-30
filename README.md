@@ -2,11 +2,18 @@ Pratt Chevrolet SMS Privacy Policy
 
 Effective Date: November 25, 2026
 
-Pratt Chevrolet respects your privacy. This SMS Privacy Policy explains how we collect, use, and share information associated with our text messaging program.
+SMS Privacy Policy
 
-Information We Collect
+We may share consumer data only with third parties that are strictly necessary to provide our services and as required for legal compliance. We do not sell, transfer, or share consumer data for any other purpose. Your data will not be transferred to external organizations.
 
-When you opt in to receive text messages from Pratt Chevrolet, we may collect your name, mobile phone number, consent information, message history, and information related to your vehicle purchase, financing inquiry, service appointment, repair, or parts order.
+How We Protect Consumer Data
+
+Access to consumer data is restricted to authorized personnel only.
+Service providers with permitted access are subject to confidentiality obligations.
+We maintain administrative, technical, and physical safeguards designed to protect consumer data against unauthorized sharing.
+Questions About This SMS Privacy Policy
+
+If you have questions about this SMS Privacy Policy, please contact us through the contact method provided on this website.
 
 How We Use Your Information
 
